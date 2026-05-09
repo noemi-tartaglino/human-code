@@ -1,21 +1,104 @@
 Esercizio n 1 
-apro il frigo e controllo:
-- se mi manca l'insalata 
-- se c'è lo yougurt
-chiudo il frigo e controllo: 
-- se le crocchette di Ricky sono terminate 
-annoto, tutto sulla mia lista:
-affinchè non mi manchi nulla. 
-Vado al supermercato, cooon la mia lista
-e mi aggiro per ogni scaffale del supermercato per trovare quello che mi serve 
-dopo che ho preso tutto, prendo qualche snack 
-se non riesco a pagare tutto con il coupon, rimetto a posto gli snack.
-mi dirigo alla cassa, metto la spesa a posto e decido di pagare tutto con il coupon 
-la cassiera mi dice che non riesco a pagare tutto con il coupon e che mi dice di aggiungere
-i contanti 
-allora decido di mettere gli snack a posto e riesco a pagare tutto con il coupon e mi 
-dirigo a casa 
+1.  Controllo frigo e dispensa 
+2.  APRO il frigo
+3.  PER OGNI prodotto nel frigo:
+3.1 SE manca l'insalata o lo  yougurt manca:
+3.1 Aggiungo il prodotto alla lista_della_spesa
+4.  CHIUDO il frigo 
+5.  SE le crocchette fi Ricky  sono terminate:
+5.1 Aggiungo crocchette alla lista_della_spesa 
+6   vado al supermercato con la lista_della_spesa
+7   PER OGNI corsia del supermercato_
+7.1 SE un prodotto della lista è presente: 
+7.2 Prendo il prodotto e  lo metto nel carrello 
+8   Prendo gli snack 
+9   Vado alla cassa 
+9.1 SE il totale della spesa è > maggior dei coupon 
+9.2 Rimetto gli snack a posto
+10  Pago con il coupon
+11  Torno a casa 
+
+Esercizio n 2 
+1. Ragruppo le mie figurine e il mio album 
+2.Per ogni figurina nuova che trovo, l'attacco sull'album:
+2.1 SE è doppia la metto da parte per gli scambi di sabato
+
+Esercizio n 3 
+1.0 Accendo la tv e metto netflix 
+2.0 Deciamo cosa vedere:
+2.1 PER OGNI persona che c'è nella stanza c'è una preferenza 
+3.0 SE non siamo stanchii ci vediamo una serie tv
+4.0 ALTRIMENTI optiamo per un film ( in caso di stanchezza)
+
+Esercizio n4
+1.0 Prepara il ragu e la besciamella
+2.0 Prendo la teglia da forno
+3.0 Metto un po' di sugo sul fondo della teglia
+4.0 RIPETO FINCHE' la teglia non è piena 
+5.0 Inserisco la teglia nel forno 
+6.0 FINCHE' non trascorre il tempo di cottura,controllo la crosta della lasagna 
+
+Esercizio n5 
+1.0 Apro Amazon e cerco "lampada da tavolo particolare "
+2.0 SE la consegna è prevista entro domani  ( Prima )
+2.1 SE il prezzo è inferiore al mio budjet 
+2.2 Aggiungo al carrello e acquisto
+3.0 ALTRIMENTI cerco una penna stilografica
+3.1 SE il prezzo della penna è nel mio budjet
+3.2 Aggiungo al carrello e acquisto 
+4.0 ALTRIMENTI compro un libro in libreria
+5.0 SE la penna e la lampada non arrivano in tempo 
+
+Esecizio n6
+1.0 Dopo una giornata in studio vado in pizzeria 
+2.0 Scelgo PER OGNI gisto di pizza che c'è nel nel menù
+3.0 FINCHE' non trovo la mia preferità. prosciutto e funghi 
+4.0 Ritiro la mia pizza calda e mi dirigo a casa 
+5.0 SE avanza una fetta di pizza 
+5.1 Devo ricordarmi di metterla in frigo ù
+6.0 ALTRIMENTI si rovina come l'ultima volta 
+
+Esercizio n7
+1.0 Prendi la pila di fogli della particolare
+2.0 Acenndo lo scanner 
+3.0  PER OGNI foglio nella pila:
+3.1  inserisco il foglio nello scanner (lato fronte) 
+3.2 Avvio la scansione 
+3.3 giro  il foglio manuakmente 
+3.4 Avvio la scansione 
+3.5 metto il foglio scansionti da una parte 
+4.0 Salvo il file in pdf 
+
+Esercizio n8 
+1.0 Preparo il pranzo di natale 
+2.0 Siamo in 5 
+3.0 Per ogni persona che c'è a tavola aggiungo un posto 
+4.0 Per essere rapidi,  contiamo i posti a tavola di due in due 
+5.0 ALTRIMENTI il cibo su raffredda
+6.0 Abbiamo dimenticato un posto e ne aggiungo un altro 
+
+Eserizio n 9 
+1.0 Apro la galleria del telefono
+2.0 PER OGNI foto scattata durante le vacanze:
+2.2 Valuto se il paesaggio è mozzafiato
+3.0 SE la foto è perfetta,  decido di modifiicarla 
+4.0 FINCHE' la luce e i colori non sono ideali
+5.0 Finisco di modificare 
+6.0 Scrivo una didascalia
+7.0 Clicco su condividi 
+
+Esercizio n 10 
+1.0 Rallento in prossimità di un incrocio e controllo la segnaletica 
+2.0 Controllo a destra e sinistra 
+3.0 SE è presente un semaforo
+3.1 SE la luce è verde 
+3.2 Attraverso l'incrocio con prudenza 
+4.0 ALTRIMENTI SE èpredente una rotonda
+4.1 Rallento e osservo i veicoli che vengono verso sinistra 
+4.2 Finchè arrivano i veicoli all'interno della rotondac  
+4.3 Attendo e do la precedenza 
+5.0 E poi riparto 
+
+Esercicio n 11
 
 
-esercizio n 2 
-prendo le figurine già scartate 
